@@ -14,8 +14,7 @@
 
 
 
-<img width="200" height="150" alt="icon 3fs 1" src="https://github.com/user-attachments/assets/9afd3961-def9-4803-b994-a2a11f20c9fd" />
-
+<img width="200" height="150" alt="icon 3fs 1" src="https://github.com/user-attachments/assets/9afd3961-def9-4803-b994-a2a11f20c9fd" /> 
 
 
 
@@ -80,3 +79,8 @@
 
 
 
+<img width="700" height="400" alt="icon 4" src="https://github.com/user-attachments/assets/232f12eb-6ea9-4259-be17-a503630928d5" />
+
+<img width="250" height="250" alt="text 3" src="https://github.com/user-attachments/assets/4f09b084-a3ad-40b4-a1c1-59c63f28b639" />
+
+*still a wip.. best viewed in nightmode..*
