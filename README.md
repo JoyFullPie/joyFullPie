@@ -83,4 +83,6 @@
 
 <img width="250" height="250" alt="text 3" src="https://github.com/user-attachments/assets/4f09b084-a3ad-40b4-a1c1-59c63f28b639" />
 
-*still a wip.. best viewed in nightmode..*
+
+
+*still a wip.. best viewed in nightmode..*　　　　<img width="300" height="300" alt="kealime 2" src="https://github.com/user-attachments/assets/03126d5b-ad6e-479f-832b-4339414f1068" />
