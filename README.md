@@ -70,7 +70,7 @@
 
 
 　　<img width="200" height="150" alt="keylime 1" src="https://github.com/user-attachments/assets/102fe67b-4f9e-4f05-895f-f3f9815997ee" />
-<img width="650" height="300" alt="border" src="https://github.com/user-attachments/assets/b7764f3f-0347-4492-b3ce-d0dca898eee8" />
+<img width="450" height="300" alt="border" src="https://github.com/user-attachments/assets/b7764f3f-0347-4492-b3ce-d0dca898eee8" />
 
 
 
